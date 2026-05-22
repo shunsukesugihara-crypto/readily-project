@@ -1,0 +1,21 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Audit {
+  id                   Int      @id @default(autoincrement())
+  regulation_title     String
+  regulation_text      String
+  internal_policy_text String
+  compliance_score     Int
+  status               String
+  gaps_found           String
+  remediation_steps    String
+  summary              String   @default("")
+  created_at           DateTime @default(now())
+}
