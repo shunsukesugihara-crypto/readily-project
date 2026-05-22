@@ -1,4 +1,4 @@
-# Readily — AI Compliance Audit Copilot
+# AI Compliance Audit Copilot
 
 An AI-powered web app that identifies compliance gaps between regulatory documents and internal policies. Built for healthcare compliance teams who need to quickly understand where their policies fall short of CMS guidelines, HIPAA rules, or other regulations.
 
